@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ParcelBridge | Payment</title>
+    <link rel="stylesheet" href="assets/css/main.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="nav">
+        <div class="brand">Parcel<span>Bridge</span></div>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="login.html">Login</a>
+          <a href="register.html">Registration</a>
+          <a href="user-dashboard.html">User Dashboard</a>
+          <a href="admin-dashboard.html">Admin Dashboard</a>
+          <a href="bookings.html">Booking</a>
+          <a href="tracking.html">Tracking</a>
+          <a href="feedback.html">Feedback</a>
+          <a href="status.html">Pick/Drop Status</a>
+          <a class="active" href="payment.html">Payment</a>
+          <a href="order-history.html">Order History</a>
+          <a href="view-feedback.html">View Feedback</a>
+          <a href="profile.html">Update Profile</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <h2>Payment</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Select</th>
+                <th>AWB</th>
+                <th>Route</th>
+                <th>Amount</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><input type="radio" name="bookingRef" value="BK1002" /></td>
+                <td>AWB240002</td>
+                <td>Bengaluru -&gt; Mumbai</td>
+                <td>INR 420</td>
+              </tr>
+              <tr>
+                <td><input type="radio" name="bookingRef" value="BK1037" /></td>
+                <td>AWB240037</td>
+                <td>Pune -&gt; Chennai</td>
+                <td>INR 530</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card" style="margin-top: 16px; max-width: 700px">
+        <h3>Complete Payment</h3>
+        <form id="paymentForm" class="form-grid">
+          <div class="field">
+            <label for="payMethod">Method</label>
+            <select id="payMethod" name="payMethod" required>
+              <option value="">Select method</option>
+              <option value="upi">UPI</option>
+              <option value="card">Card</option>
+            </select>
+          </div>
+          <div class="field">
+            <label id="payDetailsLabel" for="payDetails">Payment Details</label>
+            <input id="payDetails" name="payDetails" required />
+          </div>
+          <div class="field full">
+            <button class="primary" type="submit">Pay Now</button>
+          </div>
+        </form>
+        <p id="paymentMsg" class="info"></p>
+      </section>
+    </main>
+
+    <script src="assets/js/validation.js"></script>
+  </body>
+</html>

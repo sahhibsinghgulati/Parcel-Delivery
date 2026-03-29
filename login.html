@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ParcelBridge | Login</title>
+    <link rel="stylesheet" href="assets/css/main.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="nav">
+        <div class="brand">Parcel<span>Bridge</span></div>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a class="active" href="login.html">Login</a>
+          <a href="register.html">Registration</a>
+          <a href="user-dashboard.html">User Dashboard</a>
+          <a href="admin-dashboard.html">Admin Dashboard</a>
+          <a href="bookings.html">Booking</a>
+          <a href="tracking.html">Tracking</a>
+          <a href="feedback.html">Feedback</a>
+          <a href="status.html">Pick/Drop Status</a>
+          <a href="payment.html">Payment</a>
+          <a href="order-history.html">Order History</a>
+          <a href="view-feedback.html">View Feedback</a>
+          <a href="profile.html">Update Profile</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="card" style="max-width: 520px; margin: 0 auto">
+        <h2>Login</h2>
+        <p>Static login page. Credentials are not checked or stored.</p>
+        <form id="loginForm" class="form-grid">
+          <div class="field full">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required />
+          </div>
+          <div class="field full">
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" required />
+          </div>
+          <div class="field full">
+            <button class="primary" type="submit">Login</button>
+          </div>
+        </form>
+        <p id="loginMsg" class="info"></p>
+        <p>New user? <a href="register.html">Register here</a>.</p>
+      </section>
+    </main>
+
+    <script src="assets/js/validation.js"></script>
+  </body>
+</html>

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ParcelBridge | Admin Dashboard</title>
+    <link rel="stylesheet" href="assets/css/main.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="nav">
+        <div class="brand">Parcel<span>Bridge</span></div>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="login.html">Login</a>
+          <a href="register.html">Registration</a>
+          <a href="user-dashboard.html">User Dashboard</a>
+          <a class="active" href="admin-dashboard.html">Admin Dashboard</a>
+          <a href="bookings.html">Booking</a>
+          <a href="tracking.html">Tracking</a>
+          <a href="feedback.html">Feedback</a>
+          <a href="status.html">Pick/Drop Status</a>
+          <a href="payment.html">Payment</a>
+          <a href="order-history.html">Order History</a>
+          <a href="view-feedback.html">View Feedback</a>
+          <a href="profile.html">Update Profile</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <h2>Admin Dashboard</h2>
+        <div class="grid cols-3">
+          <article class="metric">
+            <span>All Bookings</span><strong>48</strong>
+          </article>
+          <article class="metric">
+            <span>Delivered</span><strong>22</strong>
+          </article>
+          <article class="metric">
+            <span>Pending</span><strong>10</strong>
+          </article>
+          <article class="metric">
+            <span>Revenue (paid)</span><strong>INR 1,24,500</strong>
+          </article>
+          <article class="metric">
+            <span>Feedback Entries</span><strong>14</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="card" style="margin-top: 16px">
+        <h3>Recent Bookings</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Booking ID</th>
+                <th>AWB</th>
+                <th>Route</th>
+                <th>Type</th>
+                <th>Weight</th>
+                <th>Amount</th>
+                <th>Payment</th>
+                <th>Status</th>
+                <th>Updated</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>BK1036</td>
+                <td>AWB240036</td>
+                <td>Delhi -&gt; Jaipur</td>
+                <td>Clothing</td>
+                <td>2 kg</td>
+                <td>INR 310</td>
+                <td>paid</td>
+                <td><span class="badge delivered">delivered</span></td>
+                <td>2026-03-28</td>
+              </tr>
+              <tr>
+                <td>BK1037</td>
+                <td>AWB240037</td>
+                <td>Pune -&gt; Chennai</td>
+                <td>Electronics</td>
+                <td>4 kg</td>
+                <td>INR 530</td>
+                <td>pending</td>
+                <td><span class="badge pending">pending</span></td>
+                <td>2026-03-28</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <script src="assets/js/validation.js"></script>
+  </body>
+</html>

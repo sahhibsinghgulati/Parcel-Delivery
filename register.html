@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ParcelBridge | Registration</title>
+    <link rel="stylesheet" href="assets/css/main.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="nav">
+        <div class="brand">Parcel<span>Bridge</span></div>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="login.html">Login</a>
+          <a class="active" href="register.html">Registration</a>
+          <a href="user-dashboard.html">User Dashboard</a>
+          <a href="admin-dashboard.html">Admin Dashboard</a>
+          <a href="bookings.html">Booking</a>
+          <a href="tracking.html">Tracking</a>
+          <a href="feedback.html">Feedback</a>
+          <a href="status.html">Pick/Drop Status</a>
+          <a href="payment.html">Payment</a>
+          <a href="order-history.html">Order History</a>
+          <a href="view-feedback.html">View Feedback</a>
+          <a href="profile.html">Update Profile</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="card" style="max-width: 700px; margin: 0 auto">
+        <h2>User Registration</h2>
+        <form id="registerForm" class="form-grid">
+          <div class="field">
+            <label for="name">Full Name</label>
+            <input id="name" name="name" required />
+          </div>
+          <div class="field">
+            <label for="phone">Phone (India)</label>
+            <input id="phone" name="phone" maxlength="10" required />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required />
+          </div>
+          <div class="field">
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" required />
+          </div>
+          <div class="field">
+            <label for="confirmPassword">Confirm Password</label>
+            <input
+              id="confirmPassword"
+              name="confirmPassword"
+              type="password"
+              required
+            />
+          </div>
+          <div class="field full">
+            <label for="address">Address</label>
+            <textarea id="address" name="address"></textarea>
+          </div>
+          <div class="field full">
+            <button class="primary" type="submit">Create Account</button>
+          </div>
+        </form>
+        <p id="registerMsg" class="info"></p>
+      </section>
+    </main>
+
+    <script src="assets/js/validation.js"></script>
+  </body>
+</html>

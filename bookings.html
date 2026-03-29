@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ParcelBridge | Booking / Manage Bookings</title>
+    <link rel="stylesheet" href="assets/css/main.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="nav">
+        <div class="brand">Parcel<span>Bridge</span></div>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="login.html">Login</a>
+          <a href="register.html">Registration</a>
+          <a href="user-dashboard.html">User Dashboard</a>
+          <a href="admin-dashboard.html">Admin Dashboard</a>
+          <a class="active" href="bookings.html">Booking</a>
+          <a href="tracking.html">Tracking</a>
+          <a href="feedback.html">Feedback</a>
+          <a href="status.html">Pick/Drop Status</a>
+          <a href="payment.html">Payment</a>
+          <a href="order-history.html">Order History</a>
+          <a href="view-feedback.html">View Feedback</a>
+          <a href="profile.html">Update Profile</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="card" id="bookingFormCard">
+        <h2>Create Booking</h2>
+        <form id="bookingForm" class="form-grid">
+          <div class="field">
+            <label for="senderName">Sender Name</label
+            ><input id="senderName" name="senderName" required />
+          </div>
+          <div class="field">
+            <label for="senderCity">Sender City</label
+            ><input id="senderCity" name="senderCity" required />
+          </div>
+          <div class="field">
+            <label for="senderPincode">Sender Pincode</label
+            ><input
+              id="senderPincode"
+              name="senderPincode"
+              maxlength="6"
+              required
+            />
+          </div>
+          <div class="field">
+            <label for="receiverName">Receiver Name</label
+            ><input id="receiverName" name="receiverName" required />
+          </div>
+          <div class="field">
+            <label for="receiverCity">Receiver City</label
+            ><input id="receiverCity" name="receiverCity" required />
+          </div>
+          <div class="field">
+            <label for="receiverPincode">Receiver Pincode</label
+            ><input
+              id="receiverPincode"
+              name="receiverPincode"
+              maxlength="6"
+              required
+            />
+          </div>
+          <div class="field">
+            <label for="packageType">Package Type</label>
+            <select id="packageType" name="packageType" required>
+              <option value="">Select</option>
+              <option value="Documents">Documents</option>
+              <option value="Electronics">Electronics</option>
+              <option value="Clothing">Clothing</option>
+              <option value="Fragile">Fragile</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="weightKg">Weight (kg)</label
+            ><input
+              id="weightKg"
+              name="weightKg"
+              type="number"
+              step="0.1"
+              required
+            />
+          </div>
+          <div class="field">
+            <label for="amount">Amount (INR)</label
+            ><input id="amount" name="amount" type="number" required />
+          </div>
+          <div class="field full">
+            <button class="primary" type="submit">Submit Booking</button>
+          </div>
+        </form>
+        <p id="bookingMsg" class="info"></p>
+      </section>
+
+      <section class="card" style="margin-top: 16px">
+        <h3>Bookings</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Booking ID</th>
+                <th>AWB</th>
+                <th>Route</th>
+                <th>Type</th>
+                <th>Weight</th>
+                <th>Amount</th>
+                <th>Payment</th>
+                <th>Status</th>
+                <th>Updated</th>
+                <th>Action (Admin)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>BK1001</td>
+                <td>AWB240001</td>
+                <td>Bengaluru -&gt; Pune</td>
+                <td>Documents</td>
+                <td>1 kg</td>
+                <td>INR 180</td>
+                <td>paid</td>
+                <td><span class="badge in-transit">in-transit</span></td>
+                <td>2026-03-25</td>
+                <td>-</td>
+              </tr>
+              <tr>
+                <td>BK1002</td>
+                <td>AWB240002</td>
+                <td>Bengaluru -&gt; Mumbai</td>
+                <td>Electronics</td>
+                <td>3.5 kg</td>
+                <td>INR 420</td>
+                <td>pending</td>
+                <td><span class="badge pending">pending</span></td>
+                <td>2026-03-27</td>
+                <td>-</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <script src="assets/js/validation.js"></script>
+  </body>
+</html>
